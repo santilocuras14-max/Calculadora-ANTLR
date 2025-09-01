@@ -1,0 +1,14 @@
+# Ejemplos de uso con palabras clave en español e inglés
+modo grados
+a = 30
+imprimir Sin(a)
+imprimir Cos(0)
+imprimir Tan(45)
+imprimir Sqrt(9)
+imprimir Ln(2.718281828)
+imprimir Log(1000)
+imprimir 5!
+imprimir 3 + 4 * 2
+imprimir (3 + 4) * 2
+mode rad
+print Sin(3.1415926535/2)
